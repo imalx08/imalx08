@@ -1,6 +1,7 @@
 ![Profile Banner](assets/profile-banner.png)
 
 
+
 \<h1 align="center">Hey, I'm Alex! 👋\</h1>
 
 \<h3 align="center">Curious Mind. Relentless Learner. Building Ideas into Reality Through Code. 🚀\</h3>
@@ -85,3 +86,23 @@ Academic performance and CGPA-related project.
 \<p align="center">   \<img src="[https://streak-stats.demolab.com?user=imalx08&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=imalx08\&theme=tokyonight\&hide_border=true)"/> \</p>
 
 ---
+
+## 🤝 Let's Connect
+
+\<p>   💼 LinkedIn: [Connect with me]\(yog raj) \</p>
+
+\<p>   🌐 Portfolio: Coming Soon \</p>
+
+\<p>   📧 Email: imalex205517\@gmail.com \</p>
+
+---
+
+\<h3 align="center">✨ My Philosophy\</h3>
+
+\<h3 align="center">\<i>"Great things are built one line of code at a time."\</i>\</h3>
+
+\<p align="center">   Thanks for visiting my profile! ⭐ \</p>
+
+\<p align="center">
+&#x20; \<b>BUILD • LEARN • INNOVATE • REPEAT\</b>
+\</p>
