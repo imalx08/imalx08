@@ -1,18 +1,79 @@
 ![Profile Banner](assets/profile-banner.png)
 
-## Hi there 👋
 
-<!--
-**imalx08/imalx08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<h1 align="center">Hey, I'm Alex! 👋\</h1>
 
-Here are some ideas to get you started:
+\<h3 align="center">Curious Mind. Relentless Learner. Building Ideas into Reality Through Code. 🚀\</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p align="center">
+&#x20; Aspiring Software Engineer | AI & Technology
+\</p>
+
+---
+
+## 💫 About Me
+
+🎓 Integrated M.Tech student at **SRM University-AP**.
+
+💻 Passionate about software development, technology and problem-solving.
+
+🌱 Constantly learning, experimenting and exploring new technologies.
+
+🤖 Exploring Artificial Intelligence, Machine Learning and Agentic AI.
+
+🛠️ Love building practical projects and turning ideas into reality.
+
+🎯 Working towards becoming a skilled Software Engineer.
+
+---
+
+## 💻 Tech Stack & Tools
+
+**Programming Languages**
+
+\<p>
+&#x20; Java • Python • SQL • JavaScript
+\</p>
+
+**Libraries & Frameworks**
+
+\<p>
+&#x20; NumPy • Pandas • React • Node.js • Express.js
+\</p>
+
+**Databases & Developer Tools**
+
+\<p>
+&#x20; SQLite • Git • GitHub • VS Code • Ollama
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 [RetailPulse](https://github.com/imalx08/retailpulse)
+
+Retail analytics project focused on sales data and business insights.
+
+### 📈 [Sales Dashboard](https://github.com/imalx08/sales-dashboard)
+
+Sales data analysis and visualization project.
+
+### 🎓 [CGPA Pro](https://github.com/imalx08/cgpa-pro)
+
+Academic performance and CGPA-related project.
+
+---
+
+## 🧠 Currently Exploring
+
+- Data Structures & Algorithms
+- Backend Development
+- Artificial Intelligence & Machine Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI & AI Agents
+- Model Context Protocol (MCP)
+- System Design
+
+---
