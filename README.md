@@ -1,30 +1,24 @@
 ![Profile Banner](assets/profile-banner.png)
 
 
+![Profile Banner](assets/profile-banner.png)
 
-\<h1 align="center">Hey, I'm Alex! 👋\</h1>
+# Hey, I'm Alex! 👋
 
-\<h3 align="center">Curious Mind. Relentless Learner. Building Ideas into Reality Through Code. 🚀\</h3>
+### Curious Mind. Relentless Learner. Building Ideas into Reality Through Code. 🚀
 
-\<p align="center">
-&#x20; Aspiring Software Engineer | AI & Technology
-\</p>
+**Aspiring Software Engineer | AI & Technology**
 
 ---
 
 ## 💫 About Me
 
-🎓 Integrated M.Tech student at **SRM University-AP**.
-
-💻 Passionate about software development, technology and problem-solving.
-
-🌱 Constantly learning, experimenting and exploring new technologies.
-
-🤖 Exploring Artificial Intelligence, Machine Learning and Agentic AI.
-
-🛠️ Love building practical projects and turning ideas into reality.
-
-🎯 Working towards becoming a skilled Software Engineer.
+- 🎓 Integrated M.Tech student at **SRM University-AP**.
+- 💻 Passionate about software development, technology and problem-solving.
+- 🌱 Constantly learning, experimenting and exploring new technologies.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Agentic AI.
+- 🛠️ Love building practical projects and turning ideas into reality.
+- 🎯 Working towards becoming a skilled Software Engineer.
 
 ---
 
@@ -32,21 +26,15 @@
 
 **Programming Languages**
 
-\<p>
-&#x20; Java • Python • SQL • JavaScript
-\</p>
+Java • Python • SQL • JavaScript
 
 **Libraries & Frameworks**
 
-\<p>
-&#x20; NumPy • Pandas • React • Node.js • Express.js
-\</p>
+NumPy • Pandas • React • Node.js • Express.js
 
 **Databases & Developer Tools**
 
-\<p>
-&#x20; SQLite • Git • GitHub • VS Code • Ollama
-\</p>
+SQLite • Git • GitHub • VS Code • Ollama
 
 ---
 
@@ -81,28 +69,26 @@ Academic performance and CGPA-related project.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=imalx08&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=imalx08\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=imalx08&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=imalx08\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=imalx08&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=imalx08&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=imalx08\&theme=tokyonight\&hide_border=true)"/> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imalx08&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=imalx08&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p>   💼 LinkedIn: [Connect with me]\(yog raj) \</p>
-
-\<p>   🌐 Portfolio: Coming Soon \</p>
-
-\<p>   📧 Email: imalex205517\@gmail.com \</p>
+- 💼 LinkedIn: Coming Soon
+- 🌐 Portfolio: Coming Soon
+- 📧 Email: [imalex205517@gmail.com](mailto:imalex205517@gmail.com)
 
 ---
 
-\<h3 align="center">✨ My Philosophy\</h3>
+## ✨ My Philosophy
 
-\<h3 align="center">\<i>"Great things are built one line of code at a time."\</i>\</h3>
+> Great things are built one line of code at a time.
 
-\<p align="center">   Thanks for visiting my profile! ⭐ \</p>
+⭐ Thanks for visiting my profile!
 
-\<p align="center">
-&#x20; \<b>BUILD • LEARN • INNOVATE • REPEAT\</b>
-\</p>
+**BUILD • LEARN • INNOVATE • REPEAT** 🚀
