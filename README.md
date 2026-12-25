@@ -1,3 +1,5 @@
+![Profile Banner](assets/profile-banner.png)
+
 ## Hi there 👋
 
 <!--
