@@ -77,3 +77,11 @@ Academic performance and CGPA-related project.
 - System Design
 
 ---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=imalx08&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=imalx08\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=imalx08&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=imalx08\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=imalx08&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=imalx08\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+---
