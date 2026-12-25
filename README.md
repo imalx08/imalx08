@@ -1,7 +1,7 @@
 ![Profile Banner](assets/profile-banner.png)
 
 
-![Profile Banner](assets/profile-banner.png)
+
 
 # Hey, I'm Alex! 👋
 
