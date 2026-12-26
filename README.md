@@ -1,94 +1,40 @@
-![Profile Banner](assets/profile-banner.png)
+<div align="center">
 
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:34d399&height=180&section=header&text=Hi%2C%20I'm%20Raj&fontSize=42&fontColor=ffffff&animation=fadeIn)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=34D399&center=true&vCenter=true&width=620&lines=Software+Engineering+%7C+AI+%26+Technology;Full-stack+with+Spring+Boot+%26+React;Data+projects+in+Python+%26+SQL;Building+one+line+of+code+at+a+time)](https://github.com/imalx08)
 
+</div>
 
-# Hey, I'm Alex! 👋
+## 👋 About me
 
-### Curious Mind. Relentless Learner. Building Ideas into Reality Through Code. 🚀
+- 🔭 Building **[CGPA Pro](https://github.com/imalx08/cgpa-pro)**, a full-stack academic performance tracker
+- 📊 Working on **[loan-default-risk](https://github.com/imalx08/loan-default-risk)**, predicting loan default risk with scikit-learn
+- 💡 I like turning data and ideas into things people can actually use
 
-**Aspiring Software Engineer | AI & Technology**
+## 🧰 Tech stack
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,react,vite,js,py,flask,postgres,docker,git,github,vscode" />
+</p>
 
-## 💫 About Me
+## 🚀 Featured project
 
-- 🎓 Integrated M.Tech student at **SRM University-AP**.
-- 💻 Passionate about software development, technology and problem-solving.
-- 🌱 Constantly learning, experimenting and exploring new technologies.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and Agentic AI.
-- 🛠️ Love building practical projects and turning ideas into reality.
-- 🎯 Working towards becoming a skilled Software Engineer.
+| | |
+|---|---|
+| **[🎓 CGPA Pro](https://github.com/imalx08/cgpa-pro)** | Full-stack CGPA/SGPA calculator with accounts, dashboard, goal planner, backlog tracking, semester comparison and PDF/CSV reports. |
+| **Stack** | Spring Boot · React · PostgreSQL · JWT · Docker |
 
----
+## 📂 More projects
 
-## 💻 Tech Stack & Tools
-
-**Programming Languages**
-
-Java • Python • SQL • JavaScript
-
-**Libraries & Frameworks**
-
-NumPy • Pandas • React • Node.js • Express.js
-
-**Databases & Developer Tools**
-
-SQLite • Git • GitHub • VS Code • Ollama
-
----
-
-## 🚀 Featured Projects
-
-### 📊 [RetailPulse](https://github.com/imalx08/retailpulse)
-
-Retail analytics project focused on sales data and business insights.
-
-### 📈 [Sales Dashboard](https://github.com/imalx08/sales-dashboard)
-
-Sales data analysis and visualization project.
-
-### 🎓 [CGPA Pro](https://github.com/imalx08/cgpa-pro)
-
-Academic performance and CGPA-related project.
-
----
-
-## 🧠 Currently Exploring
-
-- Data Structures & Algorithms
-- Backend Development
-- Artificial Intelligence & Machine Learning
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI & AI Agents
-- Model Context Protocol (MCP)
-- System Design
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=imalx08&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imalx08&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=imalx08&theme=tokyonight&hide_border=true)
-
----
-
-## 🤝 Let's Connect
-
-- 💼 LinkedIn: Coming Soon
-- 🌐 Portfolio: Coming Soon
-- 📧 Email: [imalex205517@gmail.com](mailto:imalex205517@gmail.com)
-
----
-
-## ✨ My Philosophy
+- **[retailpulse](https://github.com/imalx08/retailpulse)**: e-commerce sales and retention analytics with Python, pandas and SQL
+- **[loan-default-risk](https://github.com/imalx08/loan-default-risk)**: loan default prediction (work in progress)
+- **[sales-dashboard](https://github.com/imalx08/sales-dashboard)**: sales dashboard in Python
 
 > Great things are built one line of code at a time.
 
 ⭐ Thanks for visiting my profile!
 
 **BUILD • LEARN • INNOVATE • REPEAT** 🚀
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:34d399&height=100&section=footer)
