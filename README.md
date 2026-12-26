@@ -10,7 +10,6 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=imalx08&label=Profile%20views&color=34d399&style=flat)
 ![Followers](https://img.shields.io/github/followers/imalx08?style=flat&logo=github&color=6366f1)
-![Repos](https://img.shields.io/badge/Public%20repos-5-34d399?style=flat&logo=github)
 
 </div>
 
@@ -103,6 +102,14 @@ Sales data analysis and visualization project.
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=imalx08&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 📅 Contribution Graph
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/34d399/imalx08" alt="imalx08 GitHub contribution chart" />
 </p>
 
 ---
