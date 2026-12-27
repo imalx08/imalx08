@@ -8,14 +8,22 @@
 
 ### Curious Mind. Relentless Learner. Building Ideas into Reality Through Code. 🚀
 
+**Aspiring Software Engineer | AI & Technology**
+
 ![Profile views](https://komarev.com/ghpvc/?username=imalx08&label=Profile%20views&color=34d399&style=flat)
 ![Followers](https://img.shields.io/github/followers/imalx08?style=flat&logo=github&color=6366f1)
+[![Email](https://img.shields.io/badge/Email-Contact_me-34d399?style=flat&logo=gmail&logoColor=white)](mailto:imalex205517@gmail.com)
+
+<sub>👇 Click the sections below to open them</sub>
 
 </div>
 
 ---
 
-## 💫 About Me
+<details open>
+<summary><b>💫 About Me</b></summary>
+
+<br>
 
 - 🎓 Integrated M.Tech student at **SRM University-AP**.
 - 💻 Passionate about software development, technology and problem-solving.
@@ -24,9 +32,12 @@
 - 🛠️ Love building practical projects and turning ideas into reality.
 - 🎯 Working towards becoming a skilled Software Engineer.
 
----
+</details>
 
-## 💻 Tech Stack & Tools
+<details>
+<summary><b>💻 Tech Stack & Tools</b></summary>
+
+<br>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,js,react,nodejs,express,spring,postgres,sqlite,numpy,pandas,git,github,vscode" />
@@ -38,9 +49,34 @@
 
 **Databases & Developer Tools:** PostgreSQL • SQLite • Git • GitHub • VS Code • Ollama
 
+</details>
+
+<details>
+<summary><b>🧠 Currently Exploring</b></summary>
+
+<br>
+
+- Data Structures & Algorithms
+- Backend Development
+- Artificial Intelligence & Machine Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI & AI Agents
+- Model Context Protocol (MCP)
+- System Design
+
+</details>
+
 ---
 
 ## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/imalx08/cgpa-pro"><img src="https://img.shields.io/badge/🎓_CGPA_Pro-Open-6366f1?style=for-the-badge" /></a>
+  <a href="https://github.com/imalx08/retailpulse"><img src="https://img.shields.io/badge/📊_RetailPulse-Open-34d399?style=for-the-badge" /></a>
+  <a href="https://github.com/imalx08/sales-dashboard"><img src="https://img.shields.io/badge/📈_Sales_Dashboard-Open-6366f1?style=for-the-badge" /></a>
+  <a href="https://github.com/imalx08/loan-default-risk"><img src="https://img.shields.io/badge/🏦_Loan_Risk-Open-34d399?style=for-the-badge" /></a>
+</p>
 
 <table>
   <tr>
@@ -61,27 +97,24 @@
   </tr>
 </table>
 
-### 🎓 [CGPA Pro](https://github.com/imalx08/cgpa-pro)
+<details>
+<summary><b>📖 What each project does (click to open)</b></summary>
 
-Full-stack academic performance tracker with accounts, dashboard, goal planner, backlog tracking, semester comparison and PDF/CSV reports. **Spring Boot · React · PostgreSQL · JWT**
+<br>
 
-### 📊 [RetailPulse](https://github.com/imalx08/retailpulse)
+**🎓 [CGPA Pro](https://github.com/imalx08/cgpa-pro)**
+Full-stack academic performance tracker with accounts, dashboard, goal planner, backlog tracking, semester comparison and PDF/CSV reports. *Spring Boot · React · PostgreSQL · JWT*
 
+**📊 [RetailPulse](https://github.com/imalx08/retailpulse)**
 E-commerce sales and retention analytics using Python, pandas and SQL (RFM, cohorts), with a Flask interactive dashboard.
 
-### 🏦 [Loan Default Risk](https://github.com/imalx08/loan-default-risk)
-
-Predicting loan default risk from LendingClub data with Python and scikit-learn. Work in progress.
-
-### 📈 [Sales Dashboard](https://github.com/imalx08/sales-dashboard)
-
+**📈 [Sales Dashboard](https://github.com/imalx08/sales-dashboard)**
 Sales data analysis and visualization project.
 
----
+**🏦 [Loan Default Risk](https://github.com/imalx08/loan-default-risk)**
+Predicting loan default risk from LendingClub data with Python and scikit-learn. Work in progress.
 
-## 🧠 Currently Exploring
-
-`Data Structures & Algorithms` · `Backend Development` · `AI & Machine Learning` · `Large Language Models (LLMs)` · `Retrieval-Augmented Generation (RAG)` · `Agentic AI & AI Agents` · `Model Context Protocol (MCP)` · `System Design`
+</details>
 
 ---
 
@@ -96,29 +129,15 @@ Sales data analysis and visualization project.
   <img src="https://streak-stats.demolab.com?user=imalx08&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=imalx08&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=imalx08&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-## 📅 Contribution Graph
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/34d399/imalx08" alt="imalx08 GitHub contribution chart" />
-</p>
-
 ---
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: Coming Soon
-- 🌐 Portfolio: Coming Soon
-- 📧 Email: [imalex205517@gmail.com](mailto:imalex205517@gmail.com)
+<p align="center">
+  <a href="mailto:imalex205517@gmail.com"><img src="https://img.shields.io/badge/Email-imalex205517@gmail.com-34d399?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/LinkedIn-Coming_Soon-lightgrey?style=for-the-badge&logo=linkedin" />
+  <img src="https://img.shields.io/badge/Portfolio-Coming_Soon-lightgrey?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</p>
 
 ---
 
